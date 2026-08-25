@@ -6,26 +6,11 @@ const skillGroups = [
     items: [
       'Python',
       'C++',
+      'HTML5',
+      'Tailwind',
       'JavaScript',
-      'SQL',
-    ],
-  },
-  {
-    title: 'Language',
-    items: [
-      'Computational Linguistics',
-      'Phonetics',
-      'Speech Processing',
-      'NLP',
-    ],
-  },
-  {
-    title: 'Research',
-    items: [
-      'Machine Learning',
-      'Statistical Analysis',
-      'Experimental Design',
-      'Data Visualization',
+      'SQLite',
+      'PHP'
     ],
   },
   {
@@ -45,12 +30,12 @@ function Skills() {
   return (
     <section
       id="skills"
-      className="bg-[#FAFAF8] px-6 py-28"
+      className="bg-[#FAFAF8] px-6 py-8"
     >
       <div className="max-w-6xl mx-auto">
 
         {/* Section label */}
-        <div className="flex items-center gap-3 mb-5">
+        <h2 className="flex items-center gap-3 mb-5">
           <span className="text-sm font-medium text-[#6D5ACF]">
             03
           </span>
@@ -58,7 +43,7 @@ function Skills() {
           <span className="text-sm font-medium uppercase tracking-[0.2em] text-[#686868]">
             / Skills
           </span>
-        </div>
+        </h2>
 
         <div className="max-w-2xl mb-14 mx-auto">
           <p className="mt-5 text-lg text-[#686868] leading-relaxed">
@@ -69,34 +54,67 @@ function Skills() {
         </div>
 
         {/* Skills */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {skillGroups.map((group) => (
-            <div
-              key={group.title}
-              className="border-t-2 border-[#6D5ACF] pt-6"
-            >
-              <h3 className="font-display text-xl font-bold text-[#171717]">
-                {group.title}
-              </h3>
-
-              <ul className="mt-5 space-y-3">
-                {group.items.map((item) => (
-                  <li
-                    key={item}
-                    className="text-[#686868] flex items-start gap-3"
-                  >
-                    <span className="text-[#6D5ACF] mt-1.5">
-                      •
-                    </span>
-
-                    <span>
-                      {item}
-                    </span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
+        {/* Tags */}
+        <div className="max-w-4xl mx-auto">
+          <h3 className="text-left text-sm uppercase tracking-[0.2em]">Languages</h3>
+          <div className="flex flex-wrap justify-left gap-3 my-7">
+            {[
+              'Python',
+              'C++',
+              'HTML5',
+              'Tailwind',
+              'JavaScript',
+              'SQLite',
+              'PHP',
+              'R'
+            ].map((tag) => (
+              <span
+                key={tag}
+                className="px-3 py-1.5 text-medium  bg-[#E9E5FF] text-[#5D4CB8]"
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
+          <h3 className="text-left text-sm uppercase tracking-[0.2em]">Tools</h3>
+          <div className="flex flex-wrap justify-left gap-3 my-7">
+            {[
+              'Git',
+              'Jupyter',
+              'Praat',
+              'scikit-learn',
+              'NumPy',
+              'Pandas',
+              'Regex',
+              'Praatio'
+            ].map((tag) => (
+              <span
+                key={tag}
+                className="px-3 py-1.5 text-medium  bg-[#E9E5FF] text-[#5D4CB8]"
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
+          
+          <h3 className="text-left text-sm uppercase tracking-[0.2em]">Accessibility & Design</h3>
+          <div className="flex flex-wrap justify-left gap-3 my-7">
+            {[
+              'WCAG',
+              'NVDA',
+              'Adobe Acrobat',
+              'Adobe InDesign',
+              'Adobe Photoshop',
+              'Adobe After Effects'
+            ].map((tag) => (
+              <span
+                key={tag}
+                className="px-3 py-1.5 text-medium  bg-[#E9E5FF] text-[#5D4CB8]"
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
         </div>
 
       </div>

@@ -63,7 +63,7 @@ function About() {
               </h3>
 
               <p className="mt-4 text-[#686868] leading-relaxed">
-                A name for the creative side of my work — the experiments,
+                A name for the creative side of my work: the experiments,
                 ideas, and projects that don't always fit neatly into a
                 resume.
               </p>

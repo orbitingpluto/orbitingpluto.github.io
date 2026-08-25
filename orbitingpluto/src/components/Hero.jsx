@@ -33,7 +33,7 @@ function Hero() {
         </div>
 
         {/* Intro */}
-        <p className="text-lg font-medium text-[#6D5ACF] mb-5">
+        <p className="text-3xl font-medium text-[#6D5ACF] mb-5">
           Hi, I'm Mary.
         </p>
 
