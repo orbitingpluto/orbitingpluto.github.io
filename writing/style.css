@@ -1,0 +1,181 @@
+h1 {
+  max-width: 100%;
+  font-size: 3em;
+  margin-top: 1em;
+}
+
+h2 {
+    margin-bottom: 1em;
+}
+
+h3 {
+    font-size: 1.5em;
+}
+
+ul.references {
+    list-style-type: "";
+    gap: 1em;
+}
+
+ul.references li:not(:last-child) {
+   margin-block-end: 0.75rem; 
+}
+
+
+.article-img-cover {
+    width:calc(100%);
+    display: block;
+    border-radius: 1em;
+    height: 30em;
+    margin-bottom: 1em;
+    background-repeat: none;
+    background-size: cover;
+    background-position: center;
+}
+
+div.img {
+    border: solid grey 2px;
+}
+
+.twoPic {
+    display: flex;
+    width: 100%;
+    height:500px;
+    margin-left: -1em;
+    margin-top:1em;
+    margin-bottom:1em;
+}
+
+.threePic {
+    display: flex;
+    width: 100%;
+    height:500px;
+    margin-left: -1em;
+    margin-top:1em;
+    margin-bottom:1em;
+}
+
+.twoPic .img, .rightPic .img, .leftPic .img, .threePic .img {
+    position: relative;
+    margin: 0 1em 1em 1em;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    flex:1;
+}
+
+.twoPic .img {
+    margin-top: 1em;
+}
+
+.img div.caption {
+    font-size: 10px;
+    letter-spacing: normal;
+    line-height: normal;
+    padding: 1em 1em 0.5em 1em;
+    position: absolute;
+    bottom: 0;
+    left:0;
+    background-color: rgba(237, 237, 237, 0.838);
+    width:100%;
+}
+
+.rightPic {
+    display: flex;
+    float:right;
+    width: 50%;
+    height:400px;
+}
+
+.leftPic {
+    display: flex;
+    float:left;
+    width: 50%;
+    height:400px;
+}
+
+.singleCenterPic {
+    display: flex;
+    width: 30em;
+    height:700px;
+    margin: auto;
+}
+
+.singleCenterPic .img {
+    position: relative;
+    margin: 1em;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    flex:1;
+}
+
+.xtra-tall-img {
+    height: 750px;
+}
+
+.tall-img {
+    height:550px;
+}
+
+
+@media only screen and (max-width:1000px) {
+
+
+    .article-img-cover {
+        height: 30em;
+    }
+
+    .rightPic, .leftPic {
+        display: flex;
+        height:400px;
+        margin: auto;
+    }
+    .rightPic .img, .leftPic .img {
+        position: relative;
+        margin: 1em;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        flex:1;
+    }
+
+
+    .twoPic {
+        flex-direction: column;
+        height:800px;
+        margin: auto;
+    }
+
+  }
+
+  @media only screen and (max-width:750px) {
+    .rightPic, .leftPic {
+        height:300px;
+    }
+
+    .threePic {
+        margin: 1em auto;
+        height:auto;
+    }
+
+    .threePic .img {
+        height:300px;
+        margin:0.5em;
+    }
+  }
+
+  @media only screen and (max-width:500px) {
+
+    .rightPic, .leftPic {
+        float:none;
+        width:auto;
+        height:300px;
+    }
+
+    .singleCenterPic {
+        height: 300px;
+        width: 10em;
+    }
+  }
+
