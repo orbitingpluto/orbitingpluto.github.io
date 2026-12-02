@@ -232,7 +232,7 @@ h2 {
   justify-content: space-between;
   gap: 0.35rem 1rem;
   margin-bottom: 0.55rem;
-  font-size: 0.68rem;
+  font-size: 0.7rem;
 }
 
 .skill-section h3,
@@ -304,7 +304,7 @@ h2 {
 .date {
   margin: 0.25rem 0 0;
   white-space: nowrap;
-  font-size: 0.67rem;
+  font-size: 0.7rem;
 }
 
 .experience-item ul {
@@ -342,7 +342,7 @@ h2 {
 
 .writing-type {
   flex: 0 0 auto;
-  font-size: 0.66rem;
+  font-size: 0.7rem;
 }
 
 .about-copy p + p {
